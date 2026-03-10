@@ -1,0 +1,82 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "1st/level1map.tmx",
+    "expandedProjectPaths": [
+        ".",
+        "1st"
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInEditor": 1
+        },
+        "1st/level1map.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 793.939393939394,
+                "y": 1425.7575757575755
+            }
+        },
+        "1st/level1map.tmx#groundstone": {
+            "scaleInDock": 1
+        },
+        "1st/level1map.tmx#wall middle": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "1st/level1map.tmx#wall top": {
+            "scaleInDock": 1
+        },
+        "level1map.lua.tmx": {
+            "scale": 0.125,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1960,
+                "y": 236
+            }
+        },
+        "level1map.lua.tmx#mudsprite": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "level1map.lua.tmx#stonefloor": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "mudsprite.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "stonefloor.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "/Users/maximilianhaggmark/Library/LUA/1st",
+    "last.imagePath": "/Users/maximilianhaggmark/Downloads",
+    "map.height": 45,
+    "map.lastUsedExportFilter": "Lua files (*.lua)",
+    "map.lastUsedFormat": "tmx",
+    "map.width": 130,
+    "openFiles": [
+        "1st/level1map.tmx"
+    ],
+    "project": "level1.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "1st/level1map.tmx",
+        "level1map.lua.tmx",
+        "stonefloor.tsx",
+        "mudsprite.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 32,
+        "width": 32
+    }
+}
